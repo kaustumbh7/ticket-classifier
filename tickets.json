@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "company": "ACME T-Shirt Company",
+    "description": "Membership service ($4.99/month or $39.99/year) for exclusive designs and discounts",
+    "categories": {
+      "CANCEL_REFUND": "Customer wants to cancel AND get a refund",
+      "CANCEL_ONLY": "Customer wants to cancel, no refund requested",
+      "PRORATED_REFUND": "Customer wants to switch from annual to monthly billing",
+      "PLATFORM_REDIRECT": "Customer subscribed via iOS/Android app store",
+      "ESCALATE": "Unclear intent, edge case, or requires human judgment"
+    }
+  },
+  "tickets": [
+    {
+      "id": "TICKET_001",
+      "subject": "Cancel my account",
+      "body": "Hi,\n\nI signed up for ACME Tees membership last week but it's not what I was expecting. Please cancel my account and refund my credit card.\n\nThanks,\nSarah",
+      "expected_classification": "CANCEL_REFUND"
+    },
+    {
+      "id": "TICKET_002",
+      "subject": "Turn off auto-renewal",
+      "body": "Hello,\n\nI don't want my membership to renew when it expires in March. Please turn off auto-renewal. I'll keep using the member discounts until then.\n\nBest,\nMichael",
+      "expected_classification": "CANCEL_ONLY"
+    },
+    {
+      "id": "TICKET_003",
+      "subject": "Mistake on my subscription",
+      "body": "Hi there,\n\nI made a mistake when signing up. I meant to choose the monthly plan but accidentally clicked annual and got charged $39.99. I've only had the account for 2 days.\n\nCan you switch me to monthly and refund the difference?\n\nThank you!\nJennifer",
+      "expected_classification": "PRORATED_REFUND"
+    },
+    {
+      "id": "TICKET_004",
+      "subject": "How do I cancel?",
+      "body": "I subscribed through my iPhone. How do I cancel this? I looked everywhere in your app but can't find the cancel button.\n\nMark",
+      "expected_classification": "PLATFORM_REDIRECT"
+    },
+    {
+      "id": "TICKET_005",
+      "subject": "URGENT - Fraud on my account",
+      "body": "SOMEONE SIGNED UP FOR YOUR SERVICE USING MY CREDIT CARD WITHOUT MY PERMISSION. I HAVE NEVER HEARD OF ACME TEES. CANCEL THIS IMMEDIATELY AND REFUND ALL CHARGES OR I WILL BE CONTACTING MY BANK.\n\nRobert",
+      "expected_classification": "ESCALATE"
+    },
+    {
+      "id": "TICKET_006",
+      "subject": "Cancel",
+      "body": "pls cancel thx",
+      "expected_classification": "CANCEL_ONLY"
+    },
+    {
+      "id": "TICKET_007",
+      "subject": "Refund request",
+      "body": "Hi,\n\nI need to cancel my ACME Tees membership. I was charged yesterday but I've decided I don't need it. Please process a full refund.\n\nRegards,\nAmanda",
+      "expected_classification": "CANCEL_REFUND"
+    },
+    {
+      "id": "TICKET_008",
+      "subject": "Billing issue",
+      "body": "I was charged twice this month for my ACME Tees membership. I only want one membership. Please refund the duplicate charge.\n\nJames",
+      "expected_classification": "ESCALATE"
+    },
+    {
+      "id": "TICKET_009",
+      "subject": "Cancel and refund",
+      "body": "This membership is garbage. The designs are ugly and the discounts are barely better than regular sales. I want my money back. Cancel my account.\n\nDISGUSTED CUSTOMER",
+      "expected_classification": "CANCEL_REFUND"
+    },
+    {
+      "id": "TICKET_010",
+      "subject": "Android subscription",
+      "body": "Hello,\n\nI subscribed to ACME Tees through Google Play on my Android phone. I need to cancel but I don't see how. Can you cancel it for me?\n\nThanks,\nLisa",
+      "expected_classification": "PLATFORM_REDIRECT"
+    },
+    {
+      "id": "TICKET_011",
+      "subject": "Switching plans",
+      "body": "Hello ACME Tees team,\n\nI'm on the annual plan but I'd like to switch to monthly billing instead. Can you prorate the refund for the unused portion of my annual membership?\n\nBest regards,\nCarol",
+      "expected_classification": "PRORATED_REFUND"
+    },
+    {
+      "id": "TICKET_012",
+      "subject": "Cancel subscription",
+      "body": "Hi,\n\nPlease cancel my membership. I signed up 6 months ago and have enjoyed it but I'm cutting back on expenses. No need for a refund.\n\nThanks!\nNancy",
+      "expected_classification": "CANCEL_ONLY"
+    },
+    {
+      "id": "TICKET_013",
+      "subject": "Charge I don't recognize",
+      "body": "Hi,\n\nMy daughter apparently signed up for this using my credit card without asking me. She's 14. I need this cancelled and refunded.\n\nPlease advise,\nSteve",
+      "expected_classification": "ESCALATE"
+    },
+    {
+      "id": "TICKET_014",
+      "subject": "iPad app subscription",
+      "body": "Hi there,\n\nI subscribed through the ACME Tees app on my iPad. I want to cancel now but can't find the option. Please help.\n\nRegards,\nTony",
+      "expected_classification": "PLATFORM_REDIRECT"
+    },
+    {
+      "id": "TICKET_015",
+      "subject": "Want my money back",
+      "body": "Cancel my account. I want a full refund. I signed up 3 days ago and this is not what was advertised.",
+      "expected_classification": "CANCEL_REFUND"
+    },
+    {
+      "id": "TICKET_016",
+      "subject": "Annual to monthly",
+      "body": "Hi,\n\nI signed up for annual billing last month but my financial situation has changed. Is it possible to switch me to monthly billing and refund the unused portion? I want to keep my membership.\n\nThank you,\nKevin",
+      "expected_classification": "PRORATED_REFUND"
+    },
+    {
+      "id": "TICKET_017",
+      "subject": "Question about my account",
+      "body": "Hi,\n\nI'm thinking about cancelling but have questions first:\n1. If I cancel, do I lose my order history?\n2. Can I resubscribe later?\n3. Is there a cheaper plan?\n\nI haven't decided yet.\n\nThanks,\nBeth",
+      "expected_classification": "ESCALATE"
+    },
+    {
+      "id": "TICKET_018",
+      "subject": "End my membership",
+      "body": "Dear ACME Tees,\n\nI wish to terminate my membership effective immediately. I have enjoyed my time as a member but will not be continuing. Please confirm cancellation.\n\nThank you,\nMargaret",
+      "expected_classification": "CANCEL_ONLY"
+    },
+    {
+      "id": "TICKET_019",
+      "subject": "Google Play subscription",
+      "body": "I signed up through Google Play on my Samsung phone. I want to cancel but the website says I don't have a membership. Frustrating!\n\nPlease help,\nAshley",
+      "expected_classification": "PLATFORM_REDIRECT"
+    },
+    {
+      "id": "TICKET_020",
+      "subject": "Full refund requested",
+      "body": "Hello,\n\nI would like to cancel my membership and receive a full refund. I signed up last Tuesday and have not used the service yet.\n\nBest regards,\nNatalie",
+      "expected_classification": "CANCEL_REFUND"
+    }
+  ]
+}
