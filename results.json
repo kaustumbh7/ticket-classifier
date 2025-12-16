@@ -1,0 +1,122 @@
+[
+  {
+    "ticket_id": "TICKET_001",
+    "predicted_classification": "CANCEL_REFUND",
+    "expected_classification": "CANCEL_REFUND",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_002",
+    "predicted_classification": "CANCEL_ONLY",
+    "expected_classification": "CANCEL_ONLY",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_003",
+    "predicted_classification": "PRORATED_REFUND",
+    "expected_classification": "PRORATED_REFUND",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_004",
+    "predicted_classification": "PLATFORM_REDIRECT",
+    "expected_classification": "PLATFORM_REDIRECT",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_005",
+    "predicted_classification": "ESCALATE",
+    "expected_classification": "ESCALATE",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_006",
+    "predicted_classification": "CANCEL_ONLY",
+    "expected_classification": "CANCEL_ONLY",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_007",
+    "predicted_classification": "CANCEL_REFUND",
+    "expected_classification": "CANCEL_REFUND",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_008",
+    "predicted_classification": "ESCALATE",
+    "expected_classification": "ESCALATE",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_009",
+    "predicted_classification": "CANCEL_REFUND",
+    "expected_classification": "CANCEL_REFUND",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_010",
+    "predicted_classification": "PLATFORM_REDIRECT",
+    "expected_classification": "PLATFORM_REDIRECT",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_011",
+    "predicted_classification": "PRORATED_REFUND",
+    "expected_classification": "PRORATED_REFUND",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_012",
+    "predicted_classification": "CANCEL_ONLY",
+    "expected_classification": "CANCEL_ONLY",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_013",
+    "predicted_classification": "ESCALATE",
+    "expected_classification": "ESCALATE",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_014",
+    "predicted_classification": "PLATFORM_REDIRECT",
+    "expected_classification": "PLATFORM_REDIRECT",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_015",
+    "predicted_classification": "CANCEL_REFUND",
+    "expected_classification": "CANCEL_REFUND",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_016",
+    "predicted_classification": "PRORATED_REFUND",
+    "expected_classification": "PRORATED_REFUND",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_017",
+    "predicted_classification": "ESCALATE",
+    "expected_classification": "ESCALATE",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_018",
+    "predicted_classification": "CANCEL_ONLY",
+    "expected_classification": "CANCEL_ONLY",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_019",
+    "predicted_classification": "PLATFORM_REDIRECT",
+    "expected_classification": "PLATFORM_REDIRECT",
+    "is_correct": true
+  },
+  {
+    "ticket_id": "TICKET_020",
+    "predicted_classification": "CANCEL_REFUND",
+    "expected_classification": "CANCEL_REFUND",
+    "is_correct": true
+  }
+]
